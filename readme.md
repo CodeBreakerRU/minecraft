@@ -95,13 +95,13 @@ update-desktop-database ~/.local/share/applications
 
 Start the game from your newly created Gnome / Deepin shortcut (TLauncher NVIDIA) available in your dock
 
-Screenshot: before install nvidia drivers
-
-![Screenshot](images/image6.png)
-
-Screenshot: with nvidia drivers
+Screenshot: before install nvidia drivers - Intel Graphics card
 
 ![Screenshot](images/image7.png)
+
+Screenshot: with nvidia drivers - Nvidia Graphics card
+
+![Screenshot](images/image6.png)
 
 
 with ```nvidia-smi``` command you can check the GPU stats
