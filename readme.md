@@ -1,6 +1,7 @@
 
 # Install Nvidia graphic drivers for minecraft TLauncher Linux (debian / deepin)
 
+##### Update system packages
 ```
 sudo apt update -y
 ```
@@ -72,13 +73,15 @@ I have : 32GB RAM and i have allocated
 
 | JVM Flag                           | Purpose                                            |
 | ---------------------------------- | -------------------------------------------------- |
-| `-Xms4G`                           | Start with 2GB RAM                                 |
-| `-Xmx16G`                          | Max 4GB RAM (adjust for your system)               |
+| `-Xms4G`                           | Start with 4GB RAM                                 |
+| `-Xmx16G`                          | Max 16GB RAM (adjust for your system)              |
 | `-XX:+UseG1GC`                     | Use G1 Garbage Collector (optimized for Minecraft) |
 | `-XX:MaxGCPauseMillis=50`          | Short GC pauses                                    |
 | `-XX:+UseStringDeduplication`      | Deduplicate identical strings in memory            |
 | `-XX:+UnlockExperimentalVMOptions` | Enable experimental options                        |
 | `-XX:+AlwaysPreTouch`              | Pre-allocate memory for smoother performance       |
+
+
 ** some parameters may not supported in older java versions
 
 Update last line with icon  for the shortcut (place a custom image)
@@ -95,11 +98,11 @@ update-desktop-database ~/.local/share/applications
 
 Start the game from your newly created Gnome / Deepin shortcut (TLauncher NVIDIA) available in your dock
 
-Screenshot: before install nvidia drivers - Intel Graphics card
+##### Screenshot: before install nvidia drivers - Intel Graphics card
 
 ![Screenshot](images/image7.png)
 
-Screenshot: with nvidia drivers - Nvidia Graphics card
+##### Screenshot: with nvidia drivers - Nvidia Graphics card
 
 ![Screenshot](images/image6.png)
 
